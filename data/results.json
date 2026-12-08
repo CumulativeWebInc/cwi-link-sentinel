@@ -1,9 +1,9 @@
 {
   "schema": "cwi.link-scan/1.0",
   "engine": "cwi-link-sentinel/1.0.0",
-  "started_at": "2026-12-01T03:22:49.573Z",
-  "finished_at": "2026-12-01T03:23:22.351Z",
-  "duration_s": 32.8,
+  "started_at": "2026-12-08T02:42:18.124Z",
+  "finished_at": "2026-12-08T02:42:44.373Z",
+  "duration_s": 26.2,
   "record_count": 67,
   "counts": {
     "LIVE": 64,
@@ -27,7 +27,7 @@
         "provider": "Spotify"
       },
       "note": "oEmbed title contains expected \"Zooted Zone\"",
-      "checked_at": "2026-12-01T03:22:49.577Z"
+      "checked_at": "2026-12-08T02:42:18.129Z"
     },
     {
       "id": "trk_3pQEzg7x",
@@ -43,7 +43,7 @@
         "provider": "Spotify"
       },
       "note": "oEmbed title contains expected \"Shaka Zulu\"",
-      "checked_at": "2026-12-01T03:22:50.377Z"
+      "checked_at": "2026-12-08T02:42:18.579Z"
     },
     {
       "id": "trk_4NAyd7rv",
@@ -59,7 +59,7 @@
         "provider": "Spotify"
       },
       "note": "oEmbed title contains expected \"Doves & Diamonds\"",
-      "checked_at": "2026-12-01T03:22:50.809Z"
+      "checked_at": "2026-12-08T02:42:18.990Z"
     },
     {
       "id": "trk_2eSyWmId",
@@ -75,7 +75,7 @@
         "provider": "Spotify"
       },
       "note": "oEmbed title contains expected \"Diabolique\"",
-      "checked_at": "2026-12-01T03:22:51.219Z"
+      "checked_at": "2026-12-08T02:42:19.771Z"
     },
     {
       "id": "trk_2MDHAUo4",
@@ -91,7 +91,7 @@
         "provider": "Spotify"
       },
       "note": "oEmbed title contains expected \"Flamerz\"",
-      "checked_at": "2026-12-01T03:22:51.624Z"
+      "checked_at": "2026-12-08T02:42:20.164Z"
     },
     {
       "id": "trk_4XP56LZj",
@@ -107,7 +107,7 @@
         "provider": "Spotify"
       },
       "note": "oEmbed title contains expected \"Neon Nights Pt. 777\"",
-      "checked_at": "2026-12-01T03:22:52.093Z"
+      "checked_at": "2026-12-08T02:42:20.530Z"
     },
     {
       "id": "trk_2daugr3n",
@@ -123,7 +123,7 @@
         "provider": "Spotify"
       },
       "note": "oEmbed title contains expected \"Ultimate\"",
-      "checked_at": "2026-12-01T03:22:52.537Z"
+      "checked_at": "2026-12-08T02:42:21.153Z"
     },
     {
       "id": "trk_6nhzq7P7",
@@ -139,7 +139,7 @@
         "provider": "Spotify"
       },
       "note": "oEmbed title contains expected \"Painted Lady\"",
-      "checked_at": "2026-12-01T03:22:53.051Z"
+      "checked_at": "2026-12-08T02:42:21.616Z"
     },
     {
       "id": "trk_3w4RKguH",
@@ -155,7 +155,7 @@
         "provider": "Spotify"
       },
       "note": "oEmbed title contains expected \"Warped and Wicked\"",
-      "checked_at": "2026-12-01T03:22:53.447Z"
+      "checked_at": "2026-12-08T02:42:22.012Z"
     },
     {
       "id": "trk_4RFWRhPn",
@@ -171,7 +171,7 @@
         "provider": "Spotify"
       },
       "note": "oEmbed title contains expected \"Golden Diamond\"",
-      "checked_at": "2026-12-01T03:22:55.831Z"
+      "checked_at": "2026-12-08T02:42:22.730Z"
     },
     {
       "id": "trk_2tEdW6WK",
@@ -187,7 +187,7 @@
         "provider": "Spotify"
       },
       "note": "oEmbed title contains expected \"Spirits n Shadows\"",
-      "checked_at": "2026-12-01T03:22:57.283Z"
+      "checked_at": "2026-12-08T02:42:23.256Z"
     },
     {
       "id": "trk_7FQvcCS2",
@@ -203,7 +203,7 @@
         "provider": "Spotify"
       },
       "note": "oEmbed title contains expected \"Flex My Flame\"",
-      "checked_at": "2026-12-01T03:22:57.891Z"
+      "checked_at": "2026-12-08T02:42:23.624Z"
     },
     {
       "id": "trk_2ZUYjQGs",
@@ -219,7 +219,7 @@
         "provider": "Spotify"
       },
       "note": "oEmbed title contains expected \"Rainbows And Roses\"",
-      "checked_at": "2026-12-01T03:22:58.349Z"
+      "checked_at": "2026-12-08T02:42:24.132Z"
     },
     {
       "id": "trk_6NfxhZ4N",
@@ -235,7 +235,7 @@
         "provider": "Spotify"
       },
       "note": "oEmbed title contains expected \"Tears and Scars\"",
-      "checked_at": "2026-12-01T03:22:58.883Z"
+      "checked_at": "2026-12-08T02:42:24.955Z"
     },
     {
       "id": "trk_2aTbpxiF",
@@ -251,7 +251,7 @@
         "provider": "Spotify"
       },
       "note": "oEmbed title contains expected \"Toxic Elements\"",
-      "checked_at": "2026-12-01T03:22:59.341Z"
+      "checked_at": "2026-12-08T02:42:25.472Z"
     },
     {
       "id": "trk_2dvfN5rF",
@@ -267,7 +267,7 @@
         "provider": "Spotify"
       },
       "note": "oEmbed title contains expected \"7th Angel\"",
-      "checked_at": "2026-12-01T03:23:00.028Z"
+      "checked_at": "2026-12-08T02:42:25.982Z"
     },
     {
       "id": "trk_6YQq5Gsa",
@@ -283,7 +283,7 @@
         "provider": "Spotify"
       },
       "note": "oEmbed title contains expected \"Scorpions & Sapphires\"",
-      "checked_at": "2026-12-01T03:23:02.645Z"
+      "checked_at": "2026-12-08T02:42:26.380Z"
     },
     {
       "id": "trk_3KX10tZB",
@@ -299,7 +299,7 @@
         "provider": "Spotify"
       },
       "note": "oEmbed title contains expected \"Place I Go to Dream\"",
-      "checked_at": "2026-12-01T03:23:03.073Z"
+      "checked_at": "2026-12-08T02:42:26.800Z"
     },
     {
       "id": "trk_31MTBSMf",
@@ -315,7 +315,7 @@
         "provider": "Spotify"
       },
       "note": "oEmbed title contains expected \"Place I Go to Dream\"",
-      "checked_at": "2026-12-01T03:23:03.528Z"
+      "checked_at": "2026-12-08T02:42:27.419Z"
     },
     {
       "id": "trk_3tKoMnnl",
@@ -331,7 +331,7 @@
         "provider": "Spotify"
       },
       "note": "oEmbed title contains expected \"Place I Go to Dream\"",
-      "checked_at": "2026-12-01T03:23:03.955Z"
+      "checked_at": "2026-12-08T02:42:27.880Z"
     },
     {
       "id": "trk_6jJpR9Ih",
@@ -347,7 +347,7 @@
         "provider": "Spotify"
       },
       "note": "oEmbed title contains expected \"Smokin' Pain\"",
-      "checked_at": "2026-12-01T03:23:04.417Z"
+      "checked_at": "2026-12-08T02:42:28.309Z"
     },
     {
       "id": "trk_7xbS3rY8",
@@ -363,7 +363,7 @@
         "provider": "Spotify"
       },
       "note": "oEmbed title contains expected \"Phantasm\"",
-      "checked_at": "2026-12-01T03:23:04.954Z"
+      "checked_at": "2026-12-08T02:42:28.718Z"
     },
     {
       "id": "trk_4Z5UCQLq",
@@ -379,7 +379,7 @@
         "provider": "Spotify"
       },
       "note": "oEmbed title contains expected \"Misfits and Hooligans\"",
-      "checked_at": "2026-12-01T03:23:05.391Z"
+      "checked_at": "2026-12-08T02:42:29.203Z"
     },
     {
       "id": "trk_3r86Cjox",
@@ -395,7 +395,7 @@
         "provider": "Spotify"
       },
       "note": "oEmbed title contains expected \"Roses over Monaco\"",
-      "checked_at": "2026-12-01T03:23:05.812Z"
+      "checked_at": "2026-12-08T02:42:29.576Z"
     },
     {
       "id": "pl_5zhnSpZq",
@@ -411,7 +411,7 @@
         "provider": "Spotify"
       },
       "note": "oEmbed title contains expected \"New Rap Hits\"",
-      "checked_at": "2026-12-01T03:23:06.630Z"
+      "checked_at": "2026-12-08T02:42:30.141Z"
     },
     {
       "id": "pl_79Qj8SYO",
@@ -427,7 +427,7 @@
         "provider": "Spotify"
       },
       "note": "oEmbed title contains expected \"No Label Needed\"",
-      "checked_at": "2026-12-01T03:23:07.098Z"
+      "checked_at": "2026-12-08T02:42:30.789Z"
     },
     {
       "id": "pl_0hsLLFaA",
@@ -443,7 +443,7 @@
         "provider": "Spotify"
       },
       "note": "oEmbed title contains expected \"360°\"",
-      "checked_at": "2026-12-01T03:23:07.645Z"
+      "checked_at": "2026-12-08T02:42:31.189Z"
     },
     {
       "id": "graph_llms_txt",
@@ -459,7 +459,7 @@
         "content_type": "text/plain; charset=utf-8"
       },
       "note": "200 OK",
-      "checked_at": "2026-12-01T03:23:08.165Z"
+      "checked_at": "2026-12-08T02:42:31.579Z"
     },
     {
       "id": "graph_catalog_json",
@@ -475,7 +475,7 @@
         "content_type": "text/html; charset=utf-8"
       },
       "note": "HTTP 404 at https://cumulativewebinc.github.io/cwi-learn/catalog.json",
-      "checked_at": "2026-12-01T03:23:08.531Z"
+      "checked_at": "2026-12-08T02:42:31.890Z"
     },
     {
       "id": "graph_graph_json",
@@ -491,7 +491,7 @@
         "content_type": "application/json; charset=utf-8"
       },
       "note": "200 OK",
-      "checked_at": "2026-12-01T03:23:08.860Z"
+      "checked_at": "2026-12-08T02:42:32.174Z"
     },
     {
       "id": "graph_kit_json",
@@ -507,7 +507,7 @@
         "content_type": "application/json; charset=utf-8"
       },
       "note": "200 OK",
-      "checked_at": "2026-12-01T03:23:09.166Z"
+      "checked_at": "2026-12-08T02:42:32.464Z"
     },
     {
       "id": "graph_agent-card",
@@ -523,7 +523,7 @@
         "content_type": "application/json; charset=utf-8"
       },
       "note": "200 OK",
-      "checked_at": "2026-12-01T03:23:09.482Z"
+      "checked_at": "2026-12-08T02:42:32.737Z"
     },
     {
       "id": "graph_gtavi_jpg",
@@ -539,7 +539,7 @@
         "content_type": "image/jpeg"
       },
       "note": "200 OK",
-      "checked_at": "2026-12-01T03:23:09.788Z"
+      "checked_at": "2026-12-08T02:42:33.022Z"
     },
     {
       "id": "clm_zooted",
@@ -555,7 +555,7 @@
         "content_type": "text/html; charset=utf-8"
       },
       "note": "HTTP 404 at https://cumulativewebinc.github.io/cwi-trust-log/claims/clm_01M2N4M1NKM8WC5CT9FCGPHAQB.html",
-      "checked_at": "2026-12-01T03:23:10.097Z"
+      "checked_at": "2026-12-08T02:42:33.304Z"
     },
     {
       "id": "app_gear-ledger-3d-mockup",
@@ -571,7 +571,7 @@
         "content_type": "text/html; charset=utf-8"
       },
       "note": "200 OK",
-      "checked_at": "2026-12-01T03:23:10.407Z"
+      "checked_at": "2026-12-08T02:42:33.816Z"
     },
     {
       "id": "app_ultimate",
@@ -587,7 +587,7 @@
         "content_type": "text/html; charset=utf-8"
       },
       "note": "200 OK",
-      "checked_at": "2026-12-01T03:23:10.729Z"
+      "checked_at": "2026-12-08T02:42:34.304Z"
     },
     {
       "id": "app_cwi-learn",
@@ -603,7 +603,7 @@
         "content_type": "text/html; charset=utf-8"
       },
       "note": "200 OK",
-      "checked_at": "2026-12-01T03:23:11.076Z"
+      "checked_at": "2026-12-08T02:42:34.594Z"
     },
     {
       "id": "app_playback-chip",
@@ -619,7 +619,7 @@
         "content_type": "text/html; charset=utf-8"
       },
       "note": "200 OK",
-      "checked_at": "2026-12-01T03:23:11.379Z"
+      "checked_at": "2026-12-08T02:42:34.879Z"
     },
     {
       "id": "app_cwi-agent-directory",
@@ -635,7 +635,7 @@
         "content_type": "text/html; charset=utf-8"
       },
       "note": "200 OK",
-      "checked_at": "2026-12-01T03:23:11.703Z"
+      "checked_at": "2026-12-08T02:42:35.179Z"
     },
     {
       "id": "app_cwi-nft-waitlist",
@@ -651,7 +651,7 @@
         "content_type": "text/html; charset=utf-8"
       },
       "note": "200 OK",
-      "checked_at": "2026-12-01T03:23:12.024Z"
+      "checked_at": "2026-12-08T02:42:35.479Z"
     },
     {
       "id": "app_cwi-sync",
@@ -667,7 +667,7 @@
         "content_type": "text/html; charset=utf-8"
       },
       "note": "200 OK",
-      "checked_at": "2026-12-01T03:23:12.358Z"
+      "checked_at": "2026-12-08T02:42:35.772Z"
     },
     {
       "id": "app_agent-deck",
@@ -683,7 +683,7 @@
         "content_type": "text/html; charset=utf-8"
       },
       "note": "200 OK",
-      "checked_at": "2026-12-01T03:23:12.684Z"
+      "checked_at": "2026-12-08T02:42:36.070Z"
     },
     {
       "id": "app_join",
@@ -699,7 +699,7 @@
         "content_type": "text/html; charset=utf-8"
       },
       "note": "200 OK",
-      "checked_at": "2026-12-01T03:23:13.007Z"
+      "checked_at": "2026-12-08T02:42:36.368Z"
     },
     {
       "id": "app_cwi-sync-audition",
@@ -715,7 +715,7 @@
         "content_type": "text/html; charset=utf-8"
       },
       "note": "200 OK",
-      "checked_at": "2026-12-01T03:23:13.337Z"
+      "checked_at": "2026-12-08T02:42:36.673Z"
     },
     {
       "id": "app_cwi-brief-matcher",
@@ -731,7 +731,7 @@
         "content_type": "text/html; charset=utf-8"
       },
       "note": "200 OK",
-      "checked_at": "2026-12-01T03:23:14.298Z"
+      "checked_at": "2026-12-08T02:42:37.055Z"
     },
     {
       "id": "app_cwi-trust-log",
@@ -747,7 +747,7 @@
         "content_type": "text/html; charset=utf-8"
       },
       "note": "200 OK",
-      "checked_at": "2026-12-01T03:23:14.627Z"
+      "checked_at": "2026-12-08T02:42:37.352Z"
     },
     {
       "id": "app_cwi-skill-sentinel",
@@ -763,7 +763,7 @@
         "content_type": "text/html; charset=utf-8"
       },
       "note": "200 OK",
-      "checked_at": "2026-12-01T03:23:14.934Z"
+      "checked_at": "2026-12-08T02:42:37.700Z"
     },
     {
       "id": "app_cwi-verdict-watch",
@@ -779,7 +779,7 @@
         "content_type": "text/html; charset=utf-8"
       },
       "note": "200 OK",
-      "checked_at": "2026-12-01T03:23:15.258Z"
+      "checked_at": "2026-12-08T02:42:37.986Z"
     },
     {
       "id": "app_cwi-sonic-search",
@@ -795,7 +795,7 @@
         "content_type": "text/html; charset=utf-8"
       },
       "note": "200 OK",
-      "checked_at": "2026-12-01T03:23:15.582Z"
+      "checked_at": "2026-12-08T02:42:38.283Z"
     },
     {
       "id": "app_cwi-context-grants",
@@ -811,7 +811,7 @@
         "content_type": "text/html; charset=utf-8"
       },
       "note": "200 OK",
-      "checked_at": "2026-12-01T03:23:15.889Z"
+      "checked_at": "2026-12-08T02:42:38.565Z"
     },
     {
       "id": "app_cwi-settlement-prover",
@@ -827,7 +827,7 @@
         "content_type": "text/html; charset=utf-8"
       },
       "note": "200 OK",
-      "checked_at": "2026-12-01T03:23:16.197Z"
+      "checked_at": "2026-12-08T02:42:38.858Z"
     },
     {
       "id": "app_cwi-listening-room",
@@ -843,7 +843,7 @@
         "content_type": "text/html; charset=utf-8"
       },
       "note": "200 OK",
-      "checked_at": "2026-12-01T03:23:16.518Z"
+      "checked_at": "2026-12-08T02:42:39.150Z"
     },
     {
       "id": "app_cwi-change-ledger",
@@ -859,7 +859,7 @@
         "content_type": "text/html; charset=utf-8"
       },
       "note": "200 OK",
-      "checked_at": "2026-12-01T03:23:16.839Z"
+      "checked_at": "2026-12-08T02:42:39.436Z"
     },
     {
       "id": "app_cwi-identity-ledger",
@@ -875,7 +875,7 @@
         "content_type": "text/html; charset=utf-8"
       },
       "note": "200 OK",
-      "checked_at": "2026-12-01T03:23:17.168Z"
+      "checked_at": "2026-12-08T02:42:39.725Z"
     },
     {
       "id": "app_cwi-memory-seal",
@@ -891,7 +891,7 @@
         "content_type": "text/html; charset=utf-8"
       },
       "note": "200 OK",
-      "checked_at": "2026-12-01T03:23:17.492Z"
+      "checked_at": "2026-12-08T02:42:40.030Z"
     },
     {
       "id": "app_cwi-cuefinder",
@@ -907,7 +907,7 @@
         "content_type": "text/html; charset=utf-8"
       },
       "note": "200 OK",
-      "checked_at": "2026-12-01T03:23:17.949Z"
+      "checked_at": "2026-12-08T02:42:40.326Z"
     },
     {
       "id": "app_cwi-task-verdict",
@@ -923,7 +923,7 @@
         "content_type": "text/html; charset=utf-8"
       },
       "note": "200 OK",
-      "checked_at": "2026-12-01T03:23:18.257Z"
+      "checked_at": "2026-12-08T02:42:40.621Z"
     },
     {
       "id": "app_cwi-attitude-engine",
@@ -939,7 +939,7 @@
         "content_type": "text/html; charset=utf-8"
       },
       "note": "200 OK",
-      "checked_at": "2026-12-01T03:23:18.585Z"
+      "checked_at": "2026-12-08T02:42:41.057Z"
     },
     {
       "id": "app_cwi-quantum-playground",
@@ -955,7 +955,7 @@
         "content_type": "text/html; charset=utf-8"
       },
       "note": "200 OK",
-      "checked_at": "2026-12-01T03:23:18.912Z"
+      "checked_at": "2026-12-08T02:42:41.358Z"
     },
     {
       "id": "app_cwi-placement-wall",
@@ -971,7 +971,7 @@
         "content_type": "text/html; charset=utf-8"
       },
       "note": "200 OK",
-      "checked_at": "2026-12-01T03:23:19.226Z"
+      "checked_at": "2026-12-08T02:42:41.653Z"
     },
     {
       "id": "app_cwi-onboarding-pack",
@@ -987,7 +987,7 @@
         "content_type": "text/html; charset=utf-8"
       },
       "note": "200 OK",
-      "checked_at": "2026-12-01T03:23:19.573Z"
+      "checked_at": "2026-12-08T02:42:41.935Z"
     },
     {
       "id": "app_cwi-verification-kit",
@@ -1003,7 +1003,7 @@
         "content_type": "text/html; charset=utf-8"
       },
       "note": "200 OK",
-      "checked_at": "2026-12-01T03:23:19.890Z"
+      "checked_at": "2026-12-08T02:42:42.222Z"
     },
     {
       "id": "app_cwi-trust-attestation-explorer",
@@ -1019,7 +1019,7 @@
         "content_type": "text/html; charset=utf-8"
       },
       "note": "200 OK",
-      "checked_at": "2026-12-01T03:23:20.200Z"
+      "checked_at": "2026-12-08T02:42:42.541Z"
     },
     {
       "id": "app_cwi-trust-deploy-gate",
@@ -1035,7 +1035,7 @@
         "content_type": "text/html; charset=utf-8"
       },
       "note": "200 OK",
-      "checked_at": "2026-12-01T03:23:20.650Z"
+      "checked_at": "2026-12-08T02:42:42.833Z"
     },
     {
       "id": "web_cumulativeweb",
@@ -1051,7 +1051,7 @@
         "content_type": "text/html; charset=utf-8"
       },
       "note": "200 OK",
-      "checked_at": "2026-12-01T03:23:20.982Z"
+      "checked_at": "2026-12-08T02:42:43.122Z"
     },
     {
       "id": "web_github",
@@ -1067,7 +1067,7 @@
         "content_type": "text/html; charset=utf-8"
       },
       "note": "200 OK",
-      "checked_at": "2026-12-01T03:23:21.387Z"
+      "checked_at": "2026-12-08T02:42:43.476Z"
     },
     {
       "id": "web_substack",
@@ -1083,7 +1083,7 @@
         "content_type": "text/html; charset=UTF-8"
       },
       "note": "HTTP 403 at https://substack.com/@cumulativewebinc",
-      "checked_at": "2026-12-01T03:23:22.066Z"
+      "checked_at": "2026-12-08T02:42:44.094Z"
     }
   ]
 }
